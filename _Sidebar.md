@@ -1,11 +1,11 @@
 ### 简体中文
-* [快速开始](Getting-Started)
-* [问答](FAQ)
-* [设置入门](Settings)
-* [辅助工具使用说明](Utils)
+* [快速开始](Getting-Started_CHS)
+* [问答](FAQ_CHS)
+* [设置入门](Settings_CHS)
+* [辅助工具使用说明](Utils_CHS)
 
 ### ENGLISH
-* [Getting Started](Getting-Started)
-* [FAQ](FAQ)
-* [Settings](Settings)
-* [Utilities](Utils)
+* [Getting Started](Getting-Started_ENG)
+* [FAQ](FAQ_ENG)
+* [Settings](Settings_ENG)
+* [Utilities](Utils_ENG)
